@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Saiprasad Umakant Deokar | AI Engineer</title>
+
+<style>
+html{scroll-behavior:smooth;}
+:root{--bg:#121212;--text:white;--card:#1f1f1f;--accent:#00ffcc;}
+.light-mode{--bg:#f4f4f4;--text:#111;--card:white;}
+
+body{margin:0;font-family:Arial;background:var(--bg);color:var(--text);transition:0.3s;}
+
+/* Navbar */
+nav{
+ position:sticky;top:0;background:var(--card);
+ padding:12px;display:flex;justify-content:center;gap:20px;z-index:99;
+}
+nav a{color:var(--text);text-decoration:none;font-weight:bold;}
+
+/* Sections */
+section{padding:60px 20px;text-align:center;}
+h2{margin-bottom:20px;}
+
+/* Buttons */
+button,.btn{
+ background:var(--accent);border:none;padding:10px 20px;
+ border-radius:20px;cursor:pointer;margin:8px;font-weight:bold;
+}
+.btn:hover,button:hover{transform:scale(1.1);}
+
+/* Profile */
+.profile{width:150px;border-radius:50%;border:4px solid var(--accent);}
+
+/* Skill Bars */
+.bar{background:#333;border-radius:20px;margin:10px auto;width:80%;}
+.fill{background:var(--accent);padding:5px;border-radius:20px;color:black;}
+
+/* Cards */
+.projects,.certs{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;}
+.card{
+ background:var(--card);width:260px;padding:15px;border-radius:10px;cursor:pointer;
+ text-decoration:none;color:var(--text);
+}
+.card img{width:100%;border-radius:10px;}
+
+/* Modal */
+.modal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;
+ background:rgba(0,0,0,0.7);justify-content:center;align-items:center;}
+.modal-content{background:var(--card);padding:20px;border-radius:10px;width:80%;max-width:400px;}
+
+/* Contact */
+input,textarea{width:80%;padding:10px;margin:10px;border:none;border-radius:5px;}
+
+footer{padding:20px;text-align:center;opacity:0.6;}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#certs">Certificates</a>
+<a href="#contact">Contact</a>
+<button onclick="toggleTheme()">🌗</button>
+</nav>
+
+<section id="about">
+<img src="your-photo.jpg" class="profile">
+<h1>Saiprasad Umakant Deokar</h1>
+<h3 id="typing"></h3>
+<a href="resume.pdf" download class="btn">📄 Download Resume</a>
+<p>Visitors: <span id="counter"></span></p>
+</section>
+
+<section id="skills">
+<h2>💻 Skills</h2>
+<div class="bar"><div class="fill" style="width:90%">Python</div></div>
+<div class="bar"><div class="fill" style="width:80%">Java</div></div>
+<div class="bar"><div class="fill" style="width:85%">AI / ML Basics</div></div>
+<div class="bar"><div class="fill" style="width:75%">SQL</div></div>
+<div class="bar"><div class="fill" style="width:70%">IoT</div></div>
+</section>
+
+<section id="projects">
+<h2>🚀 Projects</h2>
+<div class="projects">
+<div class="card" onclick="openModal('AI Project','Machine learning prediction system.')">
+<img src="project1.jpg"><h3>AI Model</h3></div>
+<div class="card" onclick="openModal('SQL System','Database with advanced queries.')">
+<img src="project2.jpg"><h3>SQL DB</h3></div>
+<div class="card" onclick="openModal('IoT Automation','Sensor-based automation.')">
+<img src="project3.jpg"><h3>IoT System</h3></div>
+</div>
+</section>
+
+<section id="certs">
+<h2>🏅 Certificates</h2>
+<div class="certs">
+
+<a href="cer1/cer1.pdf" target="_blank" class="card">
+<h4>📄 PMKY Certificate</h4>
+<p>Click to view</p>
+</a>
+
+<a href="cer3/cer3.pdf" target="_blank" class="card">
+<h4>📄 SQL Certificate</h4>
+<p>Click to view</p>
+</a>
+
+<a href="cer4/cer4.pdf" target="_blank" class="card">
+<h4>📄 Acquiring Data Certificate</h4>
+<p>Click to view</p>
+</a>
+
+<a href="cer5/cer5.pdf" target="_blank" class="card">
+<h4>📄 Generative AI Certificate</h4>
+<p>Click to view</p>
+</a>
+
+<a href="cer6/cer6.pdf" target="_blank" class="card">
+<h4>📄 AI Python Certificate</h4>
+<p>Click to view</p>
+</a>
+
+<a href="cer7/cer7.pdf" target="_blank" class="card">
+<h4>📄 Generative AI Fluency Certificate</h4>
+<p>Click to view</p>
+</a>
+
+<a href="cer8/cer8.pdf" target="_blank" class="card">
+<h4>📄 Full Stack Python Certificate</h4>
+<p>Click to view</p>
+</a>
+
+
+
+</div>
+</section>
+
+<section id="connect">
+<h2>🔗 Connect With Me</h2>
+
+<a href="https://www.linkedin.com/in/saiprasad-deokar-b04241383/" target="_blank" class="btn">LinkedIn</a>
+
+<a href="https://github.com/deokarsaiprasad14-dot" target="_blank" class="btn">GitHub</a>
+
+<a href="https://instagram.com/saiprasad_d_111" target="_blank" class="btn">Instagram</a>
+<a href="mailto:deokarsaiprasad14@mail.com" class="btn">Email Me</a>
+
+
+</section>
+
+<section id="contact">
+<h2>📬 Contact</h2>
+<form action="https://formspree.io/f/yourcode" method="POST">
+<input type="text" name="name" placeholder="Your Name" required><br>
+<input type="email" name="email" placeholder="Your Email" required><br>
+<textarea name="message" placeholder="Message" required></textarea><br>
+<button type="submit">Send</button>
+</form>
+</section>
+
+<footer>© 2026 Saiprasad Deokar</footer>
+
+<!-- Modal -->
+<div class="modal" id="modal">
+<div class="modal-content">
+<h3 id="mTitle"></h3>
+<p id="mText"></p>
+<button onclick="closeModal()">Close</button>
+</div>
+</div>
+
+<script>
+function toggleTheme(){document.body.classList.toggle("light-mode");}
+
+const t="Aspiring AI Engineer | Problem Solver | Tech Enthusiast";
+let i=0;(function type(){if(i<t.length){typing.innerHTML+=t[i++];setTimeout(type,60);}})();
+
+function openModal(t,txt){modal.style.display="flex";mTitle.innerText=t;mText.innerText=txt;}
+function closeModal(){modal.style.display="none";}
+
+if(localStorage.visits){localStorage.visits=Number(localStorage.visits)+1;}
+else{localStorage.visits=1;}
+counter.innerText=localStorage.visits;
+</script>
+
+</body>
+</html>
